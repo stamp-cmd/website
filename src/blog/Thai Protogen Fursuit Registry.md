@@ -128,7 +128,7 @@ Built by Theodor
 
 Probably M16 MK3. Features HUB75 display.
 
-Built by *(unsure). However the display controller isn't built by him*
+Built by [RubyProtogen Studio](https://www.rubyprotogenstudio.com)[^14]
  - Base: probably M16 MK3
  - Visor style: looks like M16 MK3 default
  - Display: HUB75 Display
@@ -187,3 +187,4 @@ I'll probably keep this updated up to 10 of them. Starting to become less sparse
 [^11]: <https://www.facebook.com/photo/?fbid=122113427943101064>
 [^12]: <https://www.tiktok.com/@minty5961/video/7700203547119471892>
 [^13]: Source: I asked them IRL from [BangkokBeast 2026](https://bangkokbeasts.com/2026/)
+[^14]: <https://www.facebook.com/frost.dragonite/posts/pfbid02PvRctXMjEGkztnjg5pbk2uUD4UjqTwhNXrCnbsdq8w9i1eYWHMdtbx7RykMksDSRl>
