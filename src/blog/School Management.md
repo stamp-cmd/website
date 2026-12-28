@@ -392,7 +392,7 @@ If you enter this URL to your browser, the target website hostname might be repl
 ``` 
 
 ### Overall Map
-![Map](/assets/img/content/school_management/trans.jpeg)
+![Map](/assets/img/content/school_management/trans.png)
 
 We have figured out all variables used to get to here. Now let's go to the next step.
 

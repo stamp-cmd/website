@@ -10,9 +10,13 @@ Last updated: {{ page.date | postDate }}
 
 - Maintaining this website / old projects, if I have some spare time.
 
+- Creating fullstack [Golang](https://go.dev) web server using [Fiber](https://gofiber.io).
+
 ## Playing
 *[FPS]: First Person Shooter
 - [The Finals](https://www.reachthefinals.com/), An FPS game with **Dynamism**. 200+ Hrs spent, still bronze ~~(to be fair I was playing in sub-optimal environment)~~. Also Embark thinks Scotty shouldn't be allowed to say "twink".
+
+- [Car Mechanic Simulator 2021](https://store.steampowered.com/app/1190000/Car_Mechanic_Simulator_2021/), It's like 90% off, so I bought it.
 
 ## Watching
 - *I don't watch movie often*
@@ -26,9 +30,12 @@ Last updated: {{ page.date | postDate }}
 - [Rust](https://rust-lang.org/) programming language, After I got sold big C++ propaganda.
 
 - [Flutter](https://flutter.dev/), I should try making more mobile app *\*hmm\**
+
+- [Golang](https://go.dev/), Seems like perfect language to do network related task with rich standard library.
+
 ### Media
 
-- Drawing furry art! Nov 10 *(me and my partner's birthday)* is coming up. Also my software of choice is [Ibis Paint X](https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app) on Android tablet.
+- Drawing furry art! I'll try to get something in time for new year
 
 ### Math
 *[CS]: Computer Science
@@ -37,4 +44,4 @@ Last updated: {{ page.date | postDate }}
 
 ## Attending (furry) conventions
 
-- [BangkokBeast](https://alpha.bangkokbeasts.com/), I'm going alone *(unfortunately)* (Attended. It was very fun, since it's my first actual furry con. Met a lot of protogens. And I bought a bunch of stickers!)
+- Maybe earliest one is [TACRA](https://tacra.market/)? Hopefully they continue it.
