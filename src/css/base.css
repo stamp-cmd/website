@@ -62,7 +62,7 @@ header > div {
     width: 100%;
 }
 
-h1, h2, h3, h4, p, a, i, li {
+h1, h2, h3, h4, h5, p, a, i, li {
     font-family: "0xProto";
     line-height: 1.25rem;
 }
