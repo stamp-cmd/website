@@ -48,10 +48,11 @@ li > p > a { word-break: break-all; }
     padding: 20px;
 }
 
-p > code {
+p > code, strong > code, i > code, blockquote > code {
     padding: 0.25rem;
     font-size: 0.8rem;
-    background-color: #11111b;
+    background-color: #313244;
+    border: 1px solid #585b70;
     overflow-wrap: anywhere;
 }
 
