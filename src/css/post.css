@@ -75,3 +75,7 @@ blockquote {
     background-color: #24273a;
     border-left: 4px solid var(--peach);
 }
+
+a {
+    word-break: break-all;
+}
